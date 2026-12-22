@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.cache
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments and secrets
+.venv/
+venv/
+.env
+.env.*
+
+# Datasets and generated artifacts
+datasets/
+runs/
+/models/
+backups/
+deliverables/
+submission_pruning_c0/
+Paket_Hasil_Eksperimen_TA/
+paket_pengujian_oppo_a92/
+phash_check/
+audit_dokter/
+
+# Model files
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.safetensors
+
+# Archives and installation packages
+*.zip
+*.tar
+*.tar.gz
+*.deb
+
+# Logs
+logs/
+*.log
+logs_*.txt
+
+# Result files: only curated summaries will be committed
+results/*
+!results/summaries/
+!results/summaries/**
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
